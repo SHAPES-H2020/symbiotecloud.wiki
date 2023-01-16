@@ -1,1 +1,1 @@
-Welcome to the symbiotecloud wiki!
+This wiki describes the whole procedure for making an IoT platform symbiote-compliant (L1/L2).
