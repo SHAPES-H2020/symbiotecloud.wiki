@@ -1,1 +1,1 @@
-This wiki describes the whole procedure for making an IoT platform symbiote-compliant (L1/L2).
+This wiki describes the whole procedure for making an IoT platform symbiote-compliant (L1/L2 or L3/L4).
